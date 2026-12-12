@@ -26,7 +26,7 @@ export const viewport = { themeColor: "#8E2232", width: "device-width", initialS
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="mr" className={poppins.variable}>
+    <html lang="mr" className={poppins.variable} data-scroll-behavior="smooth">
       <body>
         <a href="#main" className="skip">Skip to content</a>
         <Header />
