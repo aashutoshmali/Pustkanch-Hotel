@@ -1,5 +1,5 @@
 export const site = {
-  url: "https://pustakanchhotel.com",
+  url: "https://www.pustakanchhotel.com",
   name: "Pustakanch Hotel",
   nameMr: "पुस्तकांचं हॉटेल",
   legalName: "Pustakanch Hotel Relax Corner",

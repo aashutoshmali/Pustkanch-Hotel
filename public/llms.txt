@@ -13,14 +13,14 @@
 - Founder honour: Maharashtra Government "Bhasha Samvardhak" award
 
 ## Pages
-- [Home](https://pustakanchhotel.com/): concept, services, location, FAQ
-- [Menu with prices](https://pustakanchhotel.com/menu/)
-- [About Aaji – Bhimabai Sampat Jondhale](https://pustakanchhotel.com/aajinbadal/)
-- [About us](https://pustakanchhotel.com/aboutus/)
-- [News coverage](https://pustakanchhotel.com/news/)
-- [Articles](https://pustakanchhotel.com/articles/)
-- [Videos](https://pustakanchhotel.com/videos/)
-- [Gallery](https://pustakanchhotel.com/gallery/)
+- [Home](https://www.pustakanchhotel.com/): concept, services, location, FAQ
+- [Menu with prices](https://www.pustakanchhotel.com/menu/)
+- [About Aaji – Bhimabai Sampat Jondhale](https://www.pustakanchhotel.com/aajinbadal/)
+- [About us](https://www.pustakanchhotel.com/aboutus/)
+- [News coverage](https://www.pustakanchhotel.com/news/)
+- [Articles](https://www.pustakanchhotel.com/articles/)
+- [Videos](https://www.pustakanchhotel.com/videos/)
+- [Gallery](https://www.pustakanchhotel.com/gallery/)
 
 ## Profiles
 - Google Maps: https://goo.gl/maps/YbTxMxL55Mg4Pk3h8

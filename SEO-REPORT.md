@@ -85,7 +85,7 @@ Every page has a unique description, a canonical URL, Open Graph and Twitter tag
 
 - NAP is identical everywhere because it comes from one source (`data/site.js`), used by the footer, Visit us, schema and FAQ.
 - Geo coordinates, hours and the map link are in the schema; a lazy-loaded Google Maps embed is now in Visit us.
-- **For the owner (Google Business Profile):** primary category "Vegetarian restaurant", secondary "Maharashtrian restaurant" / "Book store". Use the exact name "Pustakanch Hotel Relax Corner", the same phone and address, website = https://pustakanchhotel.com/ and menu link = /menu/. Post photos monthly and reply to reviews.
+- **For the owner (Google Business Profile):** primary category "Vegetarian restaurant", secondary "Maharashtrian restaurant" / "Book store". Use the exact name "Pustakanch Hotel Relax Corner", the same phone and address, website = https://www.pustakanchhotel.com/ and menu link = /menu/. Post photos monthly and reply to reviews.
 
 ## 7. Performance and Core Web Vitals
 
@@ -113,10 +113,10 @@ Not measured: Lighthouse/PageSpeed weren't run (no live URL access from here), s
 
 1. ~~Confirm there are no rooms~~ Confirmed by the owner on 2026-11-29: no rooms or stays. Still check that the ₹10–₹350 range and hours are current.
 2. Deploy, then run **PageSpeed Insights** (mobile + desktop) and the **Rich Results Test** on the live site.
-3. **Google Search Console:** add a Domain property for `pustakanchhotel.com` (DNS TXT record in Cloudflare), submit `https://pustakanchhotel.com/sitemap.xml`, and request indexing for `/` and `/menu/`.
+3. **Google Search Console:** add a Domain property for `pustakanchhotel.com` (DNS TXT record in Cloudflare), submit `https://www.pustakanchhotel.com/sitemap.xml`, and request indexing for `/` and `/menu/`.
 4. **Bing Webmaster Tools:** import the site from Search Console (one click), and it reads the same sitemap.
 5. **GA4:** not added (no measurement ID; it would add a third-party script). If wanted, prefer Cloudflare Web Analytics (cookieless, no consent banner).
-6. Make sure `www.pustakanchhotel.com` and the `*.pages.dev` URL redirect to the apex domain (Cloudflare → Rules → Redirect Rules / Pages custom domains).
+6. `www.pustakanchhotel.com` is the main address; `pustakanchhotel.com` redirects to it (Cloudflare → Rules → Redirect Rules).
 7. Keep the Google Business Profile matching the website NAP; ask happy guests for Google reviews (never incentivised).
 8. Earn genuine citations: the BBC, Loksatta and Maharashtra Times coverage already on /news/ could link back if the outlets agree.
 

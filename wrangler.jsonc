@@ -3,8 +3,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "pustkanch-hotel",
   "compatibility_date": "2026-11-01",
-  // Keep both workers.dev URLs off: without these lines each deploy can turn them back on.
-  // The site is served only from pustakanchhotel.com (custom domain set in the dashboard).
+  // www is the main address. The bare domain stays attached so it keeps its DNS and certificate;
+  // a Cloudflare redirect rule (not in this file) sends it to www.
+  "routes": [
+    { "pattern": "www.pustakanchhotel.com/*", "zone_name": "pustakanchhotel.com" },
+    { "pattern": "pustakanchhotel.com", "custom_domain": true }
+  ],
+  // Keep both workers.dev URLs off.
   "workers_dev": false,
   "preview_urls": false,
   "assets": {
