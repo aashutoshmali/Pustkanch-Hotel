@@ -3,6 +3,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "pustkanch-hotel",
   "compatibility_date": "2026-11-01",
+  // Set explicitly so every deploy turns these on, whatever the dashboard says.
+  "workers_dev": true, // pustkanch-hotel.pustakanchhotel.workers.dev
+  "preview_urls": true, // <version>-pustkanch-hotel.pustakanchhotel.workers.dev
   "assets": {
     "directory": "./out",
     // /about → /about/ to match Next's trailingSlash: true
