@@ -8,6 +8,8 @@ export default function MailForm({ subject, fields, submitLabel = "पाठव�
     <form className="form" action={`https://formsubmit.co/${site.formsubmitId}`} method="POST">
       <input type="hidden" name="_subject" value={subject} />
       <input type="hidden" name="_template" value="table" />
+      {/* Skips FormSubmit's "I'm not a robot" page; the _honey field below still catches simple bots. */}
+      <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="_next" value={`${site.url}/thank-you/`} />
       {/* Spam trap: hidden from people, filled in by bots. */}
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hp" />
