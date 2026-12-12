@@ -33,7 +33,7 @@ export default function Home() {
           ))}
         </div>
         <div className="hero__card">
-          <img className="hero__logo" src="/images/logo.webp" width="76" height="61" alt="" />
+          <span className="hero__seal"><img src="/images/logo.webp" width="302" height="243" alt="" /></span>
           <h1>
             <img className="hero__word" src="/images/wordmark.webp" width="900" height="155" alt="आजीचं पुस्तकांचं हॉटेल – Pustakanch Hotel, Nashik" />
           </h1>
